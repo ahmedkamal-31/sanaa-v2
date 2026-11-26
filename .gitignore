@@ -1,0 +1,11 @@
+bin/
+obj/
+node_modules/
+dist/
+wwwroot/
+*.db
+*.db-shm
+*.db-wal
+uploads/
+App_Data/
+appsettings.Development.json

@@ -1,0 +1,10 @@
+{
+  "Database": { "Provider": "Sqlite", "ConnectionString": "Data Source=sanaa-dev.db" },
+  "Jwt": { "Key": "GENERATE_A_RANDOM_64_CHAR_KEY", "Issuer": "Sanaa", "Audience": "Sanaa" },
+  "Seed": {
+    "Enabled": true,
+    "AdminEmail": "admin@sanaa.local",
+    "AdminPassword": "CHOOSE_A_LOCAL_ADMIN_PASSWORD",
+    "DemoPassword": "CHOOSE_A_LOCAL_DEMO_PASSWORD"
+  }
+}
